@@ -1,0 +1,18 @@
+{
+  "name": "Renova",
+  "short_name": "Renova",
+  "description": "Workouts made simple.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#191b1e",
+  "theme_color": "#191b1e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

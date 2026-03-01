@@ -1,0 +1,46 @@
+{
+    "name": "@renova/app",
+    "version": "0.0.1",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "dev": "APP_MODE=dev next dev --turbopack",
+        "build": "APP_MODE=prod next build",
+        "start": "next start",
+        "lint": "next lint",
+        "lint:fix": "next lint --fix",
+        "typecheck": "tsc --noEmit",
+        "cap:sync:ios:dev": "cross-env APP_MODE=dev cap sync ios --inline",
+        "cap:sync:ios:prod": "cross-env APP_MODE=prod cap sync ios --inline",
+        "cap:open:ios": "cap open ios"
+    },
+    "dependencies": {
+        "@ducanh2912/next-pwa": "^10.2.9",
+        "@capacitor/core": "latest",
+        "@capacitor/ios": "^8.1.0",
+        "@hookform/resolvers": "^5.2.2",
+        "@renova/ui": "workspace:*",
+        "@renova/form-camera": "workspace:*",
+        "d3-shape": "^3.2.0",
+        "lucide-react": "^0.475.0",
+        "motion": "^12.23.22",
+        "next": "^15.4.5",
+        "next-themes": "^0.4.6",
+        "react": "^19.1.1",
+        "react-dom": "^19.1.1",
+        "react-hook-form": "^7.65.0",
+        "zod": "^3.25.76",
+        "zustand": "^5.0.8"
+    },
+    "devDependencies": {
+        "@capacitor/cli": "^7.4.3",
+        "@renova/config/eslint": "workspace:^",
+        "@renova/config/typescript": "workspace:*",
+        "@types/d3-shape": "^3.1.7",
+        "@types/node": "^20.19.9",
+        "@types/react": "^19.1.9",
+        "@types/react-dom": "^19.1.7",
+        "cross-env": "^10.1.0",
+        "typescript": "^5.9.2"
+    }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalEnv": ["APP_ENV", "NODE_ENV"],
+  "globalDependencies": ["**/.env.*local"],
+  "ui": "tui",
+  "tasks": {
+    "build": {
+      "cache": true,
+      "dependsOn": ["^build"],
+      "outputs": [
+        ".next/**",
+        "dist/**",
+        "bin/**",
+        "lib/**"
+      ],
+      "env": ["APP_ENV"]
+    },
+    "start": {
+      "cache": false,
+      "persistent": true,
+      "dependsOn": ["^build"],
+      "env": ["APP_ENV"]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true,
+      "env": ["APP_ENV"]
+    },
+    "lint": {
+      "cache": false
+    },
+    "clean": {
+      "cache": false
+    },
+    "fresh": {
+      "cache": false
+    }
+  }
+}

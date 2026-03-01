@@ -1,0 +1,24 @@
+{
+  "prompts": [
+    { "id": 1, "text": "What's one thing that made you smile today, no matter how small?", "type": "gratitude" },
+    { "id": 2, "text": "Describe a moment this week when you felt proud of yourself.", "type": "expressive" },
+    { "id": 3, "text": "What's one thought that's been taking up space in your mind? Write it out and examine it.", "type": "cbt" },
+    { "id": 4, "text": "How did your body feel during or after your last workout? What did it tell you?", "type": "fitness" },
+    { "id": 5, "text": "What are three things you're grateful for right now?", "type": "gratitude" },
+    { "id": 6, "text": "Describe a challenge you're facing. What would you tell a friend in this same situation?", "type": "cbt" },
+    { "id": 7, "text": "What does feeling healthy mean to you personally?", "type": "expressive" },
+    { "id": 8, "text": "What's something you've been putting off? What's really holding you back?", "type": "cbt" },
+    { "id": 9, "text": "Write about a time you pushed through when you didn't want to. How did it feel after?", "type": "fitness" },
+    { "id": 10, "text": "Who in your life lifts you up? How can you connect with them more?", "type": "expressive" },
+    { "id": 11, "text": "What emotion has been most present for you today? Where do you feel it in your body?", "type": "expressive" },
+    { "id": 12, "text": "List 5 things your body can do that you're thankful for.", "type": "gratitude" },
+    { "id": 13, "text": "What's one small habit you could start tomorrow that would make next month better?", "type": "fitness" },
+    { "id": 14, "text": "If your stress were a weather report, what would it be today and why?", "type": "cbt" },
+    { "id": 15, "text": "What does your ideal self look like in 6 months — physically and mentally?", "type": "expressive" },
+    { "id": 16, "text": "What's something about your journey that you haven't given yourself credit for?", "type": "gratitude" },
+    { "id": 17, "text": "When did you last feel truly at peace? What were the conditions?", "type": "expressive" },
+    { "id": 18, "text": "What's one negative belief about yourself that you're ready to challenge?", "type": "cbt" },
+    { "id": 19, "text": "How does your mental state affect your workouts, and vice versa?", "type": "fitness" },
+    { "id": 20, "text": "Write a letter to your past self from 3 months ago. What have you learned?", "type": "expressive" }
+  ]
+}

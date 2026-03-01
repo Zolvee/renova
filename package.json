@@ -1,0 +1,37 @@
+{
+    "name": "renova",
+    "version": "0.0.1",
+    "private": true,
+    "scripts": {
+        "clean": "rm -rf .turbo node_modules apps/*/.next packages/*/node_modules",
+        "fresh": "turbo run clean && rm -rf .turbo node_modules apps/*/.next",
+        "check": "turbo run lint && turbo run build --force",
+        "build": "turbo build",
+        "dev": "turbo dev",
+        "lint": "turbo lint",
+        "format": "prettier --write \"**/*.{ts,tsx,md}\""
+    },
+    "devDependencies": {
+        "@renova/config/eslint": "workspace:*",
+        "@renova/config/typescript": "workspace:*",
+        "prettier": "^3.6.2",
+        "turbo": "^2.5.5",
+        "typescript": "5.7.3"
+    },
+    "packageManager": "pnpm@10.4.1",
+    "engines": {
+        "node": ">=20"
+    },
+    "pnpm": {
+        "ignoredBuiltDependencies": [
+            "@tailwindcss/oxide",
+            "core-js-pure",
+            "sharp"
+        ],
+        "onlyBuiltDependencies": [
+            "@tailwindcss/oxide",
+            "core-js-pure",
+            "sharp"
+        ]
+    }
+}

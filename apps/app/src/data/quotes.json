@@ -1,0 +1,29 @@
+{
+  "quotes": [
+    { "id": 1, "text": "The only bad workout is the one that didn't happen.", "category": "gym" },
+    { "id": 2, "text": "Take care of your body. It's the only place you have to live.", "category": "health" },
+    { "id": 3, "text": "Your mental health is a priority. Your happiness is essential.", "category": "mental_health" },
+    { "id": 4, "text": "Strength doesn't come from what you can do — it comes from overcoming the things you thought you couldn't.", "category": "gym" },
+    { "id": 5, "text": "You don't have to be extreme, just consistent.", "category": "health" },
+    { "id": 6, "text": "Small steps every day add up to something extraordinary.", "category": "mental_health" },
+    { "id": 7, "text": "The pain you feel today will be the strength you feel tomorrow.", "category": "gym" },
+    { "id": 8, "text": "Progress, not perfection.", "category": "mental_health" },
+    { "id": 9, "text": "Your body achieves what your mind believes.", "category": "gym" },
+    { "id": 10, "text": "Rest when you must, but never quit.", "category": "mental_health" },
+    { "id": 11, "text": "Self-care is not selfish. You cannot pour from an empty cup.", "category": "mental_health" },
+    { "id": 12, "text": "Every rep, every set, every drop of sweat is an investment in yourself.", "category": "gym" },
+    { "id": 13, "text": "Physical fitness is not only one of the most important keys to a healthy body, it is the basis of dynamic and creative intellectual activity.", "category": "health" },
+    { "id": 14, "text": "You are stronger than you think. The proof is in every hard day you've made it through.", "category": "mental_health" },
+    { "id": 15, "text": "Discipline is choosing between what you want now and what you want most.", "category": "gym" },
+    { "id": 16, "text": "Movement is medicine for creating change in a person's physical, emotional, and mental states.", "category": "health" },
+    { "id": 17, "text": "The groundwork of all happiness is health.", "category": "health" },
+    { "id": 18, "text": "Champions aren't made in gyms. Champions are made from something deep inside them.", "category": "gym" },
+    { "id": 19, "text": "Show up for yourself. Every single day.", "category": "mental_health" },
+    { "id": 20, "text": "Nothing in the world is worth having unless it means effort, pain, difficulty.", "category": "gym" },
+    { "id": 21, "text": "The mind is everything. What you think you become.", "category": "mental_health" },
+    { "id": 22, "text": "A one-hour workout is 4% of your day. No excuses.", "category": "gym" },
+    { "id": 23, "text": "Mental health is not a destination, but a process.", "category": "mental_health" },
+    { "id": 24, "text": "Success is walking from failure to failure with no loss of enthusiasm.", "category": "mental_health" },
+    { "id": 25, "text": "The secret of getting ahead is getting started.", "category": "health" }
+  ]
+}

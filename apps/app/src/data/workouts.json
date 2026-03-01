@@ -1,0 +1,152 @@
+{
+  "plans": [
+    {
+      "id": "beginner-full-body",
+      "name": "Beginner Full Body",
+      "goal": "general_health",
+      "experience": "beginner",
+      "daysPerWeek": 3,
+      "days": [
+        {
+          "dayNumber": 1,
+          "name": "Full Body A",
+          "exercises": [
+            { "name": "Goblet Squat", "sets": 3, "reps": "10-12", "rest": "90s", "target": "Quads, Glutes", "cue": "Keep chest tall, knees tracking over toes" },
+            { "name": "Push-Up", "sets": 3, "reps": "8-12", "rest": "60s", "target": "Chest, Triceps, Shoulders", "cue": "Maintain a straight line from head to heels" },
+            { "name": "Dumbbell Row", "sets": 3, "reps": "10 each", "rest": "60s", "target": "Back, Biceps", "cue": "Drive elbow back, squeeze shoulder blade" },
+            { "name": "Romanian Deadlift", "sets": 3, "reps": "10-12", "rest": "90s", "target": "Hamstrings, Glutes", "cue": "Hinge at hips, slight knee bend, bar close to legs" },
+            { "name": "Plank", "sets": 3, "reps": "30-45s", "rest": "45s", "target": "Core", "cue": "Squeeze glutes and abs, don't let hips sag" }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "name": "Full Body B",
+          "exercises": [
+            { "name": "Dumbbell Lunge", "sets": 3, "reps": "10 each", "rest": "90s", "target": "Quads, Glutes", "cue": "Step forward, lower back knee toward floor" },
+            { "name": "Dumbbell Shoulder Press", "sets": 3, "reps": "10-12", "rest": "60s", "target": "Shoulders, Triceps", "cue": "Press straight up, don't flare elbows" },
+            { "name": "Lat Pulldown or Band Pull", "sets": 3, "reps": "10-12", "rest": "60s", "target": "Lats, Biceps", "cue": "Pull to chin, chest up, slight lean back" },
+            { "name": "Hip Thrust", "sets": 3, "reps": "12-15", "rest": "90s", "target": "Glutes, Hamstrings", "cue": "Drive through heels, squeeze glutes at top" },
+            { "name": "Dead Bug", "sets": 3, "reps": "8 each side", "rest": "45s", "target": "Core, Stability", "cue": "Lower arm and opposite leg simultaneously, keep lower back flat" }
+          ]
+        },
+        {
+          "dayNumber": 3,
+          "name": "Full Body C",
+          "exercises": [
+            { "name": "Box Squat or Chair Squat", "sets": 4, "reps": "8-10", "rest": "90s", "target": "Quads, Glutes", "cue": "Sit back to the box, drive through heels to stand" },
+            { "name": "Dumbbell Bench Press", "sets": 3, "reps": "10-12", "rest": "60s", "target": "Chest, Triceps", "cue": "Lower with control, press up and slightly in" },
+            { "name": "Face Pull or Band Row", "sets": 3, "reps": "15", "rest": "45s", "target": "Rear Delts, Upper Back", "cue": "Pull to eye level, external rotate at top" },
+            { "name": "Conventional Deadlift", "sets": 3, "reps": "6-8", "rest": "120s", "target": "Full Posterior Chain", "cue": "Bar over mid-foot, chest up, drive floor away" },
+            { "name": "Glute Bridge", "sets": 3, "reps": "15-20", "rest": "45s", "target": "Glutes", "cue": "Feet flat, drive hips up, hold 1 second at top" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate-ppl",
+      "name": "Intermediate Push/Pull/Legs",
+      "goal": "strength",
+      "experience": "intermediate",
+      "daysPerWeek": 5,
+      "days": [
+        {
+          "dayNumber": 1,
+          "name": "Push — Chest & Shoulders",
+          "exercises": [
+            { "name": "Barbell Bench Press", "sets": 4, "reps": "6-8", "rest": "120s", "target": "Chest", "cue": "Arch slightly, retract scapula, touch chest lightly" },
+            { "name": "Overhead Press", "sets": 3, "reps": "8-10", "rest": "90s", "target": "Shoulders", "cue": "Stack bar over spine, brace core hard" },
+            { "name": "Incline Dumbbell Press", "sets": 3, "reps": "10-12", "rest": "75s", "target": "Upper Chest", "cue": "30-45° incline, elbows slightly tucked" },
+            { "name": "Lateral Raise", "sets": 3, "reps": "12-15", "rest": "60s", "target": "Side Delts", "cue": "Slight forward lean, lead with elbows" },
+            { "name": "Tricep Pushdown", "sets": 3, "reps": "12-15", "rest": "45s", "target": "Triceps", "cue": "Lock elbows at sides, full extension at bottom" }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "name": "Pull — Back & Biceps",
+          "exercises": [
+            { "name": "Pull-Up or Assisted Pull-Up", "sets": 4, "reps": "6-10", "rest": "120s", "target": "Lats, Biceps", "cue": "Full dead hang start, pull chest to bar" },
+            { "name": "Barbell Row", "sets": 4, "reps": "8-10", "rest": "90s", "target": "Mid Back", "cue": "Hinge 45°, row to lower sternum, elbows back" },
+            { "name": "Cable Lat Pulldown", "sets": 3, "reps": "10-12", "rest": "75s", "target": "Lats", "cue": "Lean back slightly, pull to chin" },
+            { "name": "Dumbbell Curl", "sets": 3, "reps": "10-12", "rest": "60s", "target": "Biceps", "cue": "Don't swing, supinate wrist at top" },
+            { "name": "Face Pull", "sets": 3, "reps": "15", "rest": "45s", "target": "Rear Delts, Rotator Cuff", "cue": "Pull to eye level, external rotate, hold briefly" }
+          ]
+        },
+        {
+          "dayNumber": 3,
+          "name": "Legs — Quad Focus",
+          "exercises": [
+            { "name": "Barbell Back Squat", "sets": 4, "reps": "6-8", "rest": "150s", "target": "Quads, Glutes", "cue": "Brace core, break at hips and knees together, drive up" },
+            { "name": "Romanian Deadlift", "sets": 3, "reps": "10-12", "rest": "90s", "target": "Hamstrings", "cue": "Hinge at hips, stretch hamstrings, keep bar close" },
+            { "name": "Leg Press", "sets": 3, "reps": "12-15", "rest": "90s", "target": "Quads, Glutes", "cue": "Feet shoulder-width, don't lock knees at top" },
+            { "name": "Leg Curl", "sets": 3, "reps": "12-15", "rest": "60s", "target": "Hamstrings", "cue": "Don't let hips rise, full contraction at top" },
+            { "name": "Calf Raise", "sets": 4, "reps": "15-20", "rest": "45s", "target": "Calves", "cue": "Full range — stretch at bottom, pause at top" }
+          ]
+        },
+        {
+          "dayNumber": 4,
+          "name": "Push — Strength Focus",
+          "exercises": [
+            { "name": "Overhead Press", "sets": 4, "reps": "5-6", "rest": "120s", "target": "Shoulders, Triceps", "cue": "Tight lats, violent hip extension to initiate" },
+            { "name": "Incline Barbell Press", "sets": 3, "reps": "8-10", "rest": "90s", "target": "Upper Chest", "cue": "Same mechanics as flat, 30° incline" },
+            { "name": "Dips", "sets": 3, "reps": "8-12", "rest": "90s", "target": "Chest, Triceps", "cue": "Lean forward for chest focus, go deep" },
+            { "name": "Cable Fly", "sets": 3, "reps": "12-15", "rest": "60s", "target": "Chest Stretch", "cue": "Slight elbow bend, hugging motion, full stretch" },
+            { "name": "Skull Crusher", "sets": 3, "reps": "10-12", "rest": "60s", "target": "Triceps", "cue": "Elbows pointing up, lower to forehead, extend" }
+          ]
+        },
+        {
+          "dayNumber": 5,
+          "name": "Legs — Posterior Focus",
+          "exercises": [
+            { "name": "Deadlift", "sets": 4, "reps": "4-6", "rest": "180s", "target": "Full Posterior Chain", "cue": "Bar over mid-foot, lats tight, drive hips through" },
+            { "name": "Bulgarian Split Squat", "sets": 3, "reps": "8-10 each", "rest": "90s", "target": "Quads, Glutes", "cue": "Torso upright, rear foot elevated, deep lunge" },
+            { "name": "Hip Thrust", "sets": 4, "reps": "10-12", "rest": "90s", "target": "Glutes", "cue": "Bar on hip crease, drive through heels, hold top" },
+            { "name": "Nordic Curl or Leg Curl", "sets": 3, "reps": "8-10", "rest": "75s", "target": "Hamstrings", "cue": "Control descent slowly, pull up with hamstrings" },
+            { "name": "Ab Wheel or Plank Variation", "sets": 3, "reps": "8-12 or 45s", "rest": "45s", "target": "Core", "cue": "Hollow body position, don't let lower back arch" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "general-health",
+      "name": "General Health & Wellness",
+      "goal": "general_health",
+      "experience": "beginner",
+      "daysPerWeek": 3,
+      "days": [
+        {
+          "dayNumber": 1,
+          "name": "Strength & Mobility",
+          "exercises": [
+            { "name": "Bodyweight Squat", "sets": 3, "reps": "15", "rest": "60s", "target": "Legs, Core", "cue": "Sit back and down, keep heels on floor" },
+            { "name": "Push-Up (or Knee Push-Up)", "sets": 3, "reps": "8-15", "rest": "60s", "target": "Chest, Arms", "cue": "Body straight, lower with control" },
+            { "name": "Hip Hinge Practice", "sets": 3, "reps": "10", "rest": "45s", "target": "Hamstrings, Lower Back", "cue": "Stand tall, push hips back, feel hamstring stretch" },
+            { "name": "Wall Angel", "sets": 2, "reps": "10", "rest": "30s", "target": "Shoulders, Posture", "cue": "Back flat on wall, slide arms up and down" },
+            { "name": "Walking or Light Cardio", "sets": 1, "reps": "10 min", "rest": "-", "target": "Heart, Lungs", "cue": "Comfortable pace, breathe through nose" }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "name": "Cardio & Core",
+          "exercises": [
+            { "name": "Brisk Walk or March in Place", "sets": 1, "reps": "5 min", "rest": "-", "target": "Warm-Up", "cue": "Swing arms, pick up pace gradually" },
+            { "name": "Step-Up (Chair or Step)", "sets": 3, "reps": "10 each", "rest": "60s", "target": "Legs, Balance", "cue": "Drive through heel to stand on step fully" },
+            { "name": "Plank or Modified Plank", "sets": 3, "reps": "20-40s", "rest": "45s", "target": "Core", "cue": "Straight line, breathe steadily" },
+            { "name": "Dead Bug", "sets": 2, "reps": "6 each side", "rest": "45s", "target": "Core Stability", "cue": "Lower back flat, move slowly and deliberately" },
+            { "name": "Light Stretch", "sets": 1, "reps": "5 min", "rest": "-", "target": "Flexibility", "cue": "Hold each stretch 20-30 seconds, breathe out to deepen" }
+          ]
+        },
+        {
+          "dayNumber": 3,
+          "name": "Full Body Circuit",
+          "exercises": [
+            { "name": "Squat to Press (Dumbbell)", "sets": 3, "reps": "10-12", "rest": "75s", "target": "Full Body", "cue": "Squat down, stand and press overhead in one motion" },
+            { "name": "Band Pull-Apart", "sets": 3, "reps": "15", "rest": "45s", "target": "Upper Back, Posture", "cue": "Arms straight, pull band apart to chest height" },
+            { "name": "Reverse Lunge", "sets": 3, "reps": "8 each", "rest": "60s", "target": "Legs, Balance", "cue": "Step back, lower back knee toward floor" },
+            { "name": "Bird Dog", "sets": 2, "reps": "8 each side", "rest": "45s", "target": "Core, Balance", "cue": "Neutral spine, extend opposite arm and leg" },
+            { "name": "Cool-Down Walk & Breathe", "sets": 1, "reps": "5 min", "rest": "-", "target": "Recovery", "cue": "Slow your breathing, let heart rate come down" }
+          ]
+        }
+      ]
+    }
+  ]
+}

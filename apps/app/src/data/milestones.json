@@ -1,0 +1,16 @@
+{
+  "milestones": [
+    { "id": "first_workout", "name": "Rep One", "icon": "🏋️", "description": "Completed your first workout", "trigger": "workouts_1" },
+    { "id": "first_journal", "name": "Page One", "icon": "📝", "description": "Wrote your first journal entry", "trigger": "journals_1" },
+    { "id": "locked_in", "name": "Locked In", "icon": "⚡", "description": "Did both a workout and journal entry on the same day", "trigger": "both_today" },
+    { "id": "week_workouts", "name": "Week's Worth", "icon": "💪", "description": "Completed 7 total workouts", "trigger": "workouts_7" },
+    { "id": "steady_mind", "name": "Steady Mind", "icon": "🧠", "description": "Wrote 7 journal entries", "trigger": "journals_7" },
+    { "id": "habit_builder", "name": "Habit Builder", "icon": "🔥", "description": "Maintained a 7-day streak", "trigger": "streak_7" },
+    { "id": "two_weeks", "name": "Two Weeks Strong", "icon": "🌟", "description": "Maintained a 14-day streak", "trigger": "streak_14" },
+    { "id": "month_strong", "name": "Month Strong", "icon": "🏆", "description": "Maintained a 30-day streak", "trigger": "streak_30" },
+    { "id": "deep_reflection", "name": "Deep Reflection", "icon": "🌊", "description": "Wrote 30 journal entries", "trigger": "journals_30" },
+    { "id": "unbroken", "name": "Unbroken", "icon": "👑", "description": "Maintained a 90-day streak", "trigger": "streak_90" },
+    { "id": "level_5", "name": "Rising", "icon": "⬆️", "description": "Reached Level 5", "trigger": "level_5" },
+    { "id": "level_10", "name": "Dedicated", "icon": "🎯", "description": "Reached Level 10", "trigger": "level_10" }
+  ]
+}
